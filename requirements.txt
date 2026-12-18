@@ -1,0 +1,6 @@
+fastapi[standard]>=0.115
+sqlalchemy>=2.0
+pydantic-settings>=2.4
+pyjwt>=2.9
+cloudinary>=1.41
+pytest>=8.0

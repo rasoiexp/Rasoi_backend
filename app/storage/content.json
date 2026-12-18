@@ -1,0 +1,76 @@
+{
+  "brand": {
+    "name": "Rasoi Express",
+    "tagline": "Cloud Kitchen · Good Food… Good Mood…",
+    "logoMark": "♨",
+    "themeLabel": "Traditional maroon & gold"
+  },
+  "contact": {
+    "primary": "7003317291",
+    "alternate": "9830023219",
+    "whatsappNumber": "917003317291"
+  },
+  "hero": {
+    "eyebrow": "ORDER · ENJOY · REPEAT",
+    "titleLines": [
+      "Authentic Indian",
+      "taste at home"
+    ],
+    "subtitle": "Homestyle flavours, made with heart.",
+    "emoji": "🍛"
+  },
+  "benefits": [
+    "🍽 Delicious Indian Food",
+    "🛵 Fast Delivery",
+    "🏪 Easy Pickup",
+    "⭐ Rewards soon"
+  ],
+  "banner": "✨ Freshly prepared · Easy ordering · Friendly service ✨",
+  "orderModes": [
+    "Home Delivery",
+    "Pickup (Self pickup)"
+  ],
+  "paymentMethods": [
+    "Cash on delivery / pickup",
+    "UPI (coordinate directly)"
+  ],
+  "deliveryStatuses": [
+    "Not assigned",
+    "Order received",
+    "Preparing",
+    "Ready for pickup",
+    "Out for delivery",
+    "Delivered"
+  ],
+  "navigation": [
+    {
+      "page": "home",
+      "icon": "⌂",
+      "label": "Home"
+    },
+    {
+      "page": "menu",
+      "icon": "☷",
+      "label": "Menu"
+    },
+    {
+      "page": "cart",
+      "icon": "🛒",
+      "label": "Cart"
+    },
+    {
+      "page": "orders",
+      "icon": "▣",
+      "label": "Orders"
+    },
+    {
+      "page": "profile",
+      "icon": "⚙",
+      "label": "Profile"
+    }
+  ],
+  "staticFiles": {
+    "manifest": "manifest.json",
+    "serviceWorker": "sw.js"
+  }
+}
